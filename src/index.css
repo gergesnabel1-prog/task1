@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root { font-family: 'DM Sans', sans-serif; color: #202a40; background: #f4f7fb; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+.page-shell { position: relative; display: grid; min-height: 100vh; place-items: center; overflow: hidden; padding: 36px 22px; background: radial-gradient(ellipse at 50% 35%, #fff 0, #f8faff 42%, #eef3f9 100%); }
+.ambient { position: absolute; border-radius: 50%; filter: blur(1px); pointer-events: none; }
+.ambient--one { width: 330px; height: 330px; top: -190px; right: 12%; background: #dce8fc77; }
+.ambient--two { width: 250px; height: 250px; bottom: -145px; left: 8%; background: #e2eaf777; }
+.demo { position: relative; width: min(100%, 430px); padding: 42px; border: 1px solid #fff; border-radius: 25px; background: rgb(255 255 255 / 72%); box-shadow: 0 24px 80px rgb(55 78 117 / 10%), 0 2px 8px rgb(55 78 117 / 3%); backdrop-filter: blur(12px); }
+.eyebrow { display: flex; align-items: center; gap: 9px; color: #71809b; font-size: 10px; font-weight: 700; letter-spacing: .15em; }
+.eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: #638ce6; box-shadow: 0 0 0 4px #638ce619; }
+h1 { margin: 24px 0 8px; font-family: Manrope, sans-serif; font-size: clamp(28px, 7vw, 35px); line-height: 1.18; letter-spacing: -.055em; font-weight: 700; }
+.intro { margin: 0 0 29px; color: #778299; font-size: 14px; line-height: 1.6; }
+.card-caption { display: flex; align-items: center; gap: 10px; margin-top: 23px; color: #9aa4b4; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
+.caption-line { width: 20px; height: 1px; background: #bdc9dc; }
+footer { margin-top: 43px; padding-top: 17px; border-top: 1px solid #e9edf3; color: #9aa4b4; font-size: 11px; }
+footer span { color: #63799f; font-weight: 600; }
+@media (max-width: 480px) { .demo { padding: 32px 25px; } }
