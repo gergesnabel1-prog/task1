@@ -1,6 +1,6 @@
-# Profile Card Demo
+# task1 — Profile Card Demo
 
-A small React + TypeScript profile card built with Vite.
+A React + TypeScript profile card built with Vite.
 
 ## Run locally
 
